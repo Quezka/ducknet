@@ -62,8 +62,19 @@ Test: `python3 -m unittest discover -s tests` (i test del browser servono PySide
 
 ## Stagno, il browser
 
-Un browser nativo Qt con barra degli indirizzi, schede, tema chiaro/scuro, italiano/russo/inglese e
-tanti meme. Si installa **solo per l'utente**, senza root: `./install.sh` (vedi [docs/browser.md](docs/browser.md)).
+Un browser nativo con barra degli indirizzi, schede, tema chiaro/scuro, italiano/russo/inglese e
+tanti meme. Dalla 0.10 è scritto in Rust ([suite-rs](https://github.com/Quezka/suite-rs), `crates/stagno`) e usa il
+motore web del sistema (WebKitGTK su Linux, WebView2 su Windows): il `.deb` e l'installer Windows sono nelle
+[release](https://github.com/Quezka/ducknet/releases), o si installa con Quay. Il vecchio browser Python in `stagno/`
+è congelato alla 0.9; `./install.sh` installa ancora quello, **solo per l'utente**, senza root
+(vedi [docs/browser.md](docs/browser.md)). Dal sorgente Rust:
+
+```sh
+git clone https://github.com/Quezka/suite-rs && cd suite-rs
+cargo run --release -p stagno -- duck://pippo.duck/
+```
+
+Il browser Python:
 
 ```sh
 ./install.sh

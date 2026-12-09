@@ -4,6 +4,11 @@ All notable changes to DuckNet and its browser Stagno. Versions follow [Semantic
 patch for fixes, minor for new features, major for breaking changes (while below 1.0,
 breaking changes bump the minor version).
 
+## [0.10.0] - 2026-12-09
+
+- **Stagno is now written in Rust.** It shows pages with the system web engine (WebKitGTK on Linux, WebView2 on Windows) instead of a bundled Chromium, so the download is a fraction of the size and it opens faster. Tabs, history, bookmarks, the address bar and the error pages with their memes work as before, and `duck://` links still open with it.
+- The DuckNet server is unchanged (still Python).
+
 ## [0.9.0] - 2026-11-27
 
 ### Changed
