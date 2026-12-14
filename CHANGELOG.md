@@ -4,6 +4,14 @@ All notable changes to DuckNet and its browser Stagno. Versions follow [Semantic
 patch for fixes, minor for new features, major for breaking changes (while below 1.0,
 breaking changes bump the minor version).
 
+## [0.11.0] - 2026-12-14
+
+- **A fresh look for every screen.** Bigger text and bigger buttons and click targets, easier to read and to hit.
+- Empty lists and pages now say what goes there and how to add the first item, instead of showing a blank space.
+- Dialog buttons always stay visible, even when the dialog is taller than the window.
+- Every screen fits small laptop screens (1366x768) and narrow windows.
+- Stagno: the start page form is styled like the rest of the suite, with the suite colours and font.
+
 ## [0.10.0] - 2026-12-09
 
 - **Stagno is now written in Rust.** It shows pages with the system web engine (WebKitGTK on Linux, WebView2 on Windows) instead of a bundled Chromium, so the download is a fraction of the size and it opens faster. Tabs, history, bookmarks, the address bar and the error pages with their memes work as before, and `duck://` links still open with it.
