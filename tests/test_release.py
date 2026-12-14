@@ -64,8 +64,8 @@ class ReleaseTest(unittest.TestCase):
     def test_ci_checks_tag_against_version(self):
         ci = read(".github", "workflows", "build.yml")
         self.assertIn("suite-rs/crates/stagno/Cargo.toml", ci)  # tag = rust stagno ver (port)
-        self.assertIn("--installer", ci)
-        self.assertIn("--deb", ci)
+        self.assertIn("ISCC.exe", ci)
+        self.assertIn("build_deb.sh", ci)
 
     def test_release_notes_script_finds_sections(self):
         import importlib.util
