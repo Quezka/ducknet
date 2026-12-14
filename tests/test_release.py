@@ -63,7 +63,7 @@ class ReleaseTest(unittest.TestCase):
 
     def test_ci_checks_tag_against_version(self):
         ci = read(".github", "workflows", "build.yml")
-        self.assertIn("ducknet/__init__.py", ci)
+        self.assertIn("suite-rs/crates/stagno/Cargo.toml", ci)  # tag = rust stagno ver (port)
         self.assertIn("--installer", ci)
         self.assertIn("--deb", ci)
 
